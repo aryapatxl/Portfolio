@@ -35,9 +35,14 @@ function NewsItem({ kicker, headline, deck, dateline, byline, body, accent }) {
       <h3 className="news-headline">{headline}</h3>
       {deck && <p className="news-deck">{deck}</p>}
       <p className="news-byline">
-        By <strong>Arya Patel</strong>
-        {byline && <span className="news-byline-role"> · {byline}</span>}
-        {dateline && <span className="news-dateline"> — {dateline}</span>}
+        <span className="news-byline-name">By Arya Patel</span>
+        {(byline || dateline) && (
+          <span className="news-byline-role">
+            {byline}
+            {byline && dateline ? ' · ' : ''}
+            {dateline}
+          </span>
+        )}
       </p>
       <p className="news-body">{body}</p>
     </motion.article>
@@ -84,7 +89,8 @@ function App() {
             <div className="desk-kicker">A NOTE FROM THE EDITOR</div>
             <h2 className="desk-headline">A reporter who learned to write to the machine.</h2>
             <p className="desk-byline">
-              By <strong>Arya Patel</strong> · <span>Editor-in-Chief, Software Engineer</span>
+              <span className="desk-byline-name">By Arya Patel</span>
+              <span>Editor-in-Chief · Software Engineer</span>
             </p>
             <div className="desk-body">
               <p>
