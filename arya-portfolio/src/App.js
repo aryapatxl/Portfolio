@@ -36,13 +36,7 @@ function NewsItem({ kicker, headline, deck, dateline, byline, body, accent }) {
       {deck && <p className="news-deck">{deck}</p>}
       <p className="news-byline">
         <span className="news-byline-name">By Arya Patel</span>
-        {(byline || dateline) && (
-          <span className="news-byline-role">
-            {byline}
-            {byline && dateline ? ' · ' : ''}
-            {dateline}
-          </span>
-        )}
+        {byline && <span className="news-byline-role">{byline}</span>}
       </p>
       <p className="news-body">{body}</p>
     </motion.article>
@@ -127,7 +121,7 @@ function App() {
               headline="Patel ships 50+ features on Barclays' regulatory data platform."
               deck="From barebones interface to production-ready tool."
               dateline="London"
-              byline="Software Engineer · Feb 2025 – Present"
+              byline="Software Engineer"
               accent="NEW"
               body="Took Lighthouse from a barebones interface to something the team actually relies on — 70+ features, optimistic UI, and the first real CI/CD pipeline. Also helped shape AskRex, an internal RAG chatbot for regulatory questions, and wrote a lot of Python and SQL on the side."
             />
@@ -136,7 +130,7 @@ function App() {
               headline="Founding engineer at an early-stage consumer startup."
               deck="Across the stack on a live product."
               dateline="Remote"
-              byline="Founding Engineer · Jan 2025 – Present"
+              byline="Founding Engineer"
               accent="STARTUP"
               body={
                 <>
@@ -159,7 +153,7 @@ function App() {
               headline="PM keeps 9 teams on track across NBC, The Grio and City of Boston."
               deck="Agile, weekly syncs, one very busy Trello board."
               dateline="Boston"
-              byline="Project Manager · Sep 2023 – May 2024"
+              byline="Project Manager"
               body="Ran Agile delivery for NBC, The Grio, and the City of Boston — nine teams, three clients, one Trello board doing a lot of heavy lifting. Weekly syncs, leadership updates, and the quiet work of unblocking people before they noticed they were stuck."
             />
             <NewsItem
@@ -167,7 +161,7 @@ function App() {
               headline="Reliance intern ships a standalone Financial Calculator API."
               deck="20+ issues closed, 10+ REST endpoints, faster loads."
               dateline="Cypress, CA"
-              byline="Software Engineering Intern · Jun 2023 – Sep 2023"
+              byline="Software Engineering Intern"
               body="Spent the summer in an unfamiliar codebase, closing 20+ issues and shipping a standalone Financial Calculator API with 10+ REST endpoints. Plus a quieter win: faster page loads and a permanent working friendship with the browser dev tools."
             />
             <NewsItem
@@ -175,7 +169,7 @@ function App() {
               headline="IGS intern turns climate data into 30+ public visualizations."
               deck="Python and Flourish, for an equitable energy transition."
               dateline="Boston"
-              byline="Data Science Intern · Mar 2023 – May 2023"
+              byline="Data Science Intern"
               body="Dug through climate datasets in Python for the Institute for Global Sustainability, hunting for what an equitable energy transition actually looks like in the numbers. Turned the findings into 30+ Flourish visualizations that ended up in published research."
             />
             <NewsItem
@@ -183,7 +177,7 @@ function App() {
               headline="Juni instructor posts 100% pass rate across Python, Java and Scratch."
               deck="Custom lesson plans, 10+ students, zero fails."
               dateline="Remote"
-              byline="Computer Science Instructor · Jun 2022 – May 2023"
+              byline="Computer Science Instructor"
               body="Taught 10+ kids Python, Java, and Scratch — custom lesson plans for each one, tuned to how they actually learned instead of how a textbook thought they should. The result: a 100% pass rate and a lot of small whiteboard victories."
             />
             <NewsItem
@@ -191,7 +185,7 @@ function App() {
               headline="Questrom RA tunes an NLP algorithm and tags 7,000+ lines of data."
               deck="Faster algorithm, cleaner training data."
               dateline="Boston"
-              byline="Research Assistant · Jun 2022 – Dec 2022"
+              byline="Research Assistant"
               body="Teamed up with a PhD student to make an NLP algorithm faster and smarter. Tagged 7,000+ lines of corporate text along the way — the unglamorous foundation behind every model that ever ends up working."
             />
             <NewsItem
@@ -199,7 +193,7 @@ function App() {
               headline="Shift lead runs the floor at Wetzel's Pretzels."
               deck="First job, first taste of owning the room."
               dateline="Brea, CA"
-              byline="Shift Lead · Sep 2020 – Aug 2021"
+              byline="Shift Lead"
               body="Led shifts at Wetzel's Pretzels — opening and closing, handling the register and the rush, and keeping a small team moving when the line got long. The first place I learned that owning the outcome means noticing what needs doing before anyone asks."
             />
 
@@ -236,7 +230,7 @@ function App() {
               headline="Graphics officer gives BU Blockchain its visual voice."
               deck="Talks and events, turned into things students stopped to look at."
               dateline="Boston"
-              byline="Graphics Officer · BU Blockchain · Jan – May 2023"
+              byline="Graphics Officer · BU Blockchain"
               body="Handled graphics and promotional material for BU Blockchain, giving a technical club a look that read clearly to newcomers and regulars alike."
             />
             <NewsItem
@@ -244,7 +238,7 @@ function App() {
               headline="Graphics officer styles the feed for BU's fashion set."
               deck="Event graphics and a consistent look for an image-conscious crowd."
               dateline="Boston"
-              byline="Graphics Officer · Fashion & Retail Association · Sep 2022 – May 2023"
+              byline="Graphics Officer · Fashion & Retail Association"
               body="Ran visual design for the Fashion and Retail Association at Boston University — event graphics, social posts, and a steady visual identity across a very image-aware audience."
             />
             <NewsItem
@@ -252,7 +246,7 @@ function App() {
               headline="Marketing chair builds the buzz for SHADES at BU."
               deck="Campaigns that put the community's work front and center."
               dateline="Boston"
-              byline="Marketing Chair · SHADES at Boston University · Sep 2022 – May 2023"
+              byline="Marketing Chair · SHADES at Boston University"
               body="Led marketing for SHADES at Boston University, growing turnout and reach through campaigns built around the community it served."
             />
           </div>
