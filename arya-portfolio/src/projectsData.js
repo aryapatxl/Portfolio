@@ -40,6 +40,32 @@ const projects = [
     coverLabel: 'NEW',
   },
   {
+    id: 'brainjail',
+    title: 'Brain Jail',
+    subtitle: 'Personal',
+    tagline: 'A macOS focus tool that makes distraction genuinely hard to reach.',
+    role: 'Creator / Engineer',
+    problem: 'Every focus app has a loophole, and your future distracted self already knows all of them.',
+    about:
+      'Brain Jail is an open-source macOS productivity tool, written in Bash, that pairs Pomodoro sessions with app- and DNS-level website blocking. I built it around the usual escape hatches people rely on to wriggle out of a blocker, so the easy workarounds simply do not work and staying focused becomes the path of least resistance.',
+    build: [
+      'Combined Pomodoro timing with app and DNS-level site blocking.',
+      'Designed around common bypass tricks to make distraction harder to reach.',
+      'Shipped open-source for macOS.',
+    ],
+    stack: ['Bash', 'macOS', 'DNS'],
+    techDetail: [
+      { label: 'Platform', value: 'macOS' },
+      { label: 'Core', value: 'Bash' },
+      { label: 'Blocking', value: 'App-level and DNS-level' },
+    ],
+    links: [],
+    cover: null,
+    coverColor: '#5a3e85',
+    coverAccent: '#2b2140',
+    coverLabel: 'FOCUS',
+  },
+  {
     id: 'kitchen',
     title: 'Kitchen Guru',
     subtitle: 'Personal',

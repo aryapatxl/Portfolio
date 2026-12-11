@@ -260,7 +260,9 @@
   font-family: 'Playfair Display', serif;
   font-style: italic;
   color: #999;
-  margin-top: 28px;
+  margin-top: 36px;
+  text-align: center;
+  letter-spacing: 2px;
 }
 
 .story-foot {

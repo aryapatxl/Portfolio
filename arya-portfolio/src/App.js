@@ -123,7 +123,7 @@ function App() {
               dateline="London"
               byline="Software Engineer · Feb 2025 – Present"
               accent="NEW"
-              body="Took Lighthouse from a barebones interface to something the team actually relies on — 50+ features, optimistic UI, the first real CI/CD pipeline on BCP2. Also helped shape AskRex, an internal compliance chatbot, and wrote a lot of Python and SQL on the side."
+              body="Took Lighthouse from a barebones interface to something the team actually relies on — 70+ features, optimistic UI, and the first real CI/CD pipeline. Also helped shape AskRex, an internal RAG chatbot for regulatory questions, and wrote a lot of Python and SQL on the side."
             />
             <NewsItem
               kicker="Startup Desk · Consumer"
@@ -134,9 +134,9 @@ function App() {
               accent="STARTUP"
               body={
                 <>
-                  Founding engineer at an early-stage consumer startup. Shipping across the stack on a live product,
-                  owning core systems end to end, and weighing in on the parts of building a company that have nothing
-                  to do with code.{' '}
+                  Founding engineer at Chaos, a live dating app with 6,000+ downloads. Building a couples experience
+                  end to end, owning core systems across the stack, and weighing in on the parts of building a company
+                  that have nothing to do with code.{' '}
                   <a
                     href="https://apps.apple.com/us/app/chaos-curated-date-nights/id6753730431"
                     target="_blank"
@@ -223,7 +223,7 @@ function App() {
 
         {/* ─── CLASSIFIEDS (SKILLS) ──────────────────────────── */}
         <section id="classifieds" className="paper-section">
-          <SectionHeader label="Classifieds">Available for hire, debate and good coffee.</SectionHeader>
+          <SectionHeader label="Classifieds" />
           <motion.div
             className="classifieds"
             variants={fadeInUp}
@@ -300,11 +300,7 @@ function App() {
         <footer className="paper-colophon">
           <div className="paper-colophon-rule" />
           <p>
-            <strong>The Arya Tribune</strong> · Published from a single laptop, served with caffeine.
-          </p>
-          <p>
-            Set in <em>Playfair Display</em> and <em>PT Serif</em>. Edited and engineered by Arya Patel.{' '}
-            <span aria-hidden="true">— 30 —</span>
+            <strong>The Arya Tribune</strong> <span aria-hidden="true">— 30 —</span>
           </p>
         </footer>
       </main>
