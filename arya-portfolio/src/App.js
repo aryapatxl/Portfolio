@@ -301,7 +301,8 @@ function App() {
               viewport={{ once: true, amount: 0.2 }}
             >
               <span className="record-label">Secondary</span>
-              <h3>IB Diploma · Sunny Hills High School</h3>
+              <h3>Sunny Hills High School</h3>
+              <p>High School Diploma &amp; IB Diploma · California State Seal of Biliteracy (Spanish)</p>
             </motion.div>
             <motion.div
               className="record-entry"
