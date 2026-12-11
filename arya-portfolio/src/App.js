@@ -121,7 +121,7 @@ function App() {
               headline="Patel ships 50+ features on Barclays' regulatory data platform."
               deck="From barebones interface to production-ready tool."
               dateline="London"
-              byline="Software Engineer"
+              byline="Software Engineer · Barclays"
               accent="NEW"
               body="Took Lighthouse from a barebones interface to something the team actually relies on — 70+ features, optimistic UI, and the first real CI/CD pipeline. Also helped shape AskRex, an internal RAG chatbot for regulatory questions, and wrote a lot of Python and SQL on the side."
             />
@@ -130,7 +130,7 @@ function App() {
               headline="Founding engineer at an early-stage consumer startup."
               deck="Across the stack on a live product."
               dateline="Remote"
-              byline="Founding Engineer"
+              byline="Founding Engineer · Chaos"
               accent="STARTUP"
               body={
                 <>
@@ -153,7 +153,7 @@ function App() {
               headline="PM keeps 9 teams on track across NBC, The Grio and City of Boston."
               deck="Agile, weekly syncs, one very busy Trello board."
               dateline="Boston"
-              byline="Project Manager"
+              byline="Project Manager · NBC, The Grio & City of Boston"
               body="Ran Agile delivery for NBC, The Grio, and the City of Boston — nine teams, three clients, one Trello board doing a lot of heavy lifting. Weekly syncs, leadership updates, and the quiet work of unblocking people before they noticed they were stuck."
             />
             <NewsItem
@@ -161,7 +161,7 @@ function App() {
               headline="Reliance intern ships a standalone Financial Calculator API."
               deck="20+ issues closed, 10+ REST endpoints, faster loads."
               dateline="Cypress, CA"
-              byline="Software Engineering Intern"
+              byline="Software Engineering Intern · Reliance Inc."
               body="Spent the summer in an unfamiliar codebase, closing 20+ issues and shipping a standalone Financial Calculator API with 10+ REST endpoints. Plus a quieter win: faster page loads and a permanent working friendship with the browser dev tools."
             />
             <NewsItem
@@ -169,7 +169,7 @@ function App() {
               headline="IGS intern turns climate data into 30+ public visualizations."
               deck="Python and Flourish, for an equitable energy transition."
               dateline="Boston"
-              byline="Data Science Intern"
+              byline="Data Science Intern · Institute for Global Sustainability"
               body="Dug through climate datasets in Python for the Institute for Global Sustainability, hunting for what an equitable energy transition actually looks like in the numbers. Turned the findings into 30+ Flourish visualizations that ended up in published research."
             />
             <NewsItem
@@ -177,7 +177,7 @@ function App() {
               headline="Juni instructor posts 100% pass rate across Python, Java and Scratch."
               deck="Custom lesson plans, 10+ students, zero fails."
               dateline="Remote"
-              byline="Computer Science Instructor"
+              byline="Computer Science Instructor · Juni Learning"
               body="Taught 10+ kids Python, Java, and Scratch — custom lesson plans for each one, tuned to how they actually learned instead of how a textbook thought they should. The result: a 100% pass rate and a lot of small whiteboard victories."
             />
             <NewsItem
@@ -185,7 +185,7 @@ function App() {
               headline="Questrom RA tunes an NLP algorithm and tags 7,000+ lines of data."
               deck="Faster algorithm, cleaner training data."
               dateline="Boston"
-              byline="Research Assistant"
+              byline="Research Assistant · Questrom School of Business"
               body="Teamed up with a PhD student to make an NLP algorithm faster and smarter. Tagged 7,000+ lines of corporate text along the way — the unglamorous foundation behind every model that ever ends up working."
             />
             <NewsItem
@@ -193,7 +193,7 @@ function App() {
               headline="Shift lead runs the floor at Wetzel's Pretzels."
               deck="First job, first taste of owning the room."
               dateline="Brea, CA"
-              byline="Shift Lead"
+              byline="Shift Lead · Wetzel's Pretzels"
               body="Led shifts at Wetzel's Pretzels — opening and closing, handling the register and the rush, and keeping a small team moving when the line got long. The first place I learned that owning the outcome means noticing what needs doing before anyone asks."
             />
 
@@ -208,14 +208,14 @@ function App() {
               kicker="Fellowship · AI Engineering"
               headline="Headstarter AI fellowship: weekly AI builds, agentic workflows, fast iteration."
               dateline="Remote · 2024"
-              byline="Software Engineering Fellow"
+              byline="Software Engineering Fellow · Headstarter AI"
               body="Built and shipped AI-driven full-stack projects on a weekly cadence with a cohort of engineers — emphasis on prompt engineering, agentic workflows, and rapid iteration."
             />
             <NewsItem
               kicker="Fellowship · Product"
               headline="SurbhiLately PM fellowship: case studies on market dynamics, user needs."
               dateline="Remote · 2022"
-              byline="PM Fellow"
+              byline="Project Management Fellow · SurbhiLately"
               body="Applied practical PM skills to conduct in-depth case studies of market dynamics and user needs, and developed strategies to address complex business challenges."
             />
           </div>
