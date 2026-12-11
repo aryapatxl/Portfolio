@@ -47,7 +47,10 @@ function StoryPage() {
           <p className="story-deck">{project.tagline}</p>
           <div className="story-byline">
             <span>By <strong>Arya Patel</strong></span>
-            <span className="story-byline-role">{project.role}</span>
+            <span className="story-byline-role">
+              {project.role}
+              {project.company ? ` · ${project.company}` : ''}
+            </span>
           </div>
         </header>
 

@@ -221,6 +221,37 @@ function App() {
           </div>
         </section>
 
+        {/* ─── COMMUNITY DESK (CLUBS / VOLUNTEERING) ─────────── */}
+        <section className="paper-section">
+          <SectionHeader label="Community Desk">Clubs, causes, and design work on the side.</SectionHeader>
+          <div className="news-grid">
+            <NewsItem
+              kicker="Community Desk · Campus"
+              headline="Graphics officer gives BU Blockchain its visual voice."
+              deck="Talks and events, turned into things students stopped to look at."
+              dateline="Boston"
+              byline="Graphics Officer · BU Blockchain · Jan – May 2023"
+              body="Handled graphics and promotional material for BU Blockchain, giving a technical club a look that read clearly to newcomers and regulars alike."
+            />
+            <NewsItem
+              kicker="Community Desk · Arts & Culture"
+              headline="Graphics officer styles the feed for BU's fashion set."
+              deck="Event graphics and a consistent look for an image-conscious crowd."
+              dateline="Boston"
+              byline="Graphics Officer · Fashion & Retail Association · Sep 2022 – May 2023"
+              body="Ran visual design for the Fashion and Retail Association at Boston University — event graphics, social posts, and a steady visual identity across a very image-aware audience."
+            />
+            <NewsItem
+              kicker="Community Desk · Arts & Culture"
+              headline="Marketing chair builds the buzz for SHADES at BU."
+              deck="Campaigns that put the community's work front and center."
+              dateline="Boston"
+              byline="Marketing Chair · SHADES at Boston University · Sep 2022 – May 2023"
+              body="Led marketing for SHADES at Boston University, growing turnout and reach through campaigns built around the community it served."
+            />
+          </div>
+        </section>
+
         {/* ─── CLASSIFIEDS (SKILLS) ──────────────────────────── */}
         <section id="classifieds" className="paper-section">
           <SectionHeader label="Classifieds" />

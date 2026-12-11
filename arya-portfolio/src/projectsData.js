@@ -16,8 +16,9 @@ const projects = [
     id: 'auditory',
     title: 'Auditory Learning App',
     subtitle: 'Personal · Ongoing',
-    tagline: 'Study on the move — audio-first, spaced repetition built in.',
+    tagline: 'An audio-first study app aims to turn commutes and runs into review time.',
     role: 'Founder / Designer / Engineer',
+    company: 'Independent',
     problem:
       'People absorb a surprising amount of information passively — on walks, runs, commutes — but flashcards, lecture clips, and interview prep all assume you are sitting in front of a screen.',
     about:
@@ -43,8 +44,9 @@ const projects = [
     id: 'brainjail',
     title: 'Brain Jail',
     subtitle: 'Personal',
-    tagline: 'A macOS focus tool that makes distraction genuinely hard to reach.',
+    tagline: 'An open-source Mac tool closes the loopholes that let focus slip.',
     role: 'Creator / Engineer',
+    company: 'Independent',
     problem: 'Every focus app has a loophole, and your future distracted self already knows all of them.',
     about:
       'Brain Jail is an open-source macOS productivity tool, written in Bash, that pairs Pomodoro sessions with app- and DNS-level website blocking. I built it around the usual escape hatches people rely on to wriggle out of a blocker, so the easy workarounds simply do not work and staying focused becomes the path of least resistance.',
@@ -69,8 +71,9 @@ const projects = [
     id: 'kitchen',
     title: 'Kitchen Guru',
     subtitle: 'Personal',
-    tagline: 'Tell it what you have. Get a recipe back.',
+    tagline: "A home cook's app turns whatever is in the fridge into dinner.",
     role: 'Full-stack Engineer',
+    company: 'Independent',
     problem:
       'Recipe sites assume you have every ingredient. Most weeknights you have six things and a deadline.',
     about:
@@ -95,8 +98,9 @@ const projects = [
     id: 'epik',
     title: 'AI Conversation Catalyst',
     subtitle: 'The EPIK Project',
-    tagline: 'Real-time GPT-4 support for human-trafficking intervention volunteers.',
+    tagline: 'A GPT-4 tool gives anti-trafficking volunteers real-time backup in the hardest conversations.',
     role: 'ML Engineer',
+    company: 'The EPIK Project',
     problem:
       'Volunteers were entering high-stakes conversations with no scaffolding. Response latency cost trust.',
     about:
@@ -123,8 +127,9 @@ const projects = [
     id: 'slack',
     title: 'DEI Slack Bot',
     subtitle: 'Community Health Analytics in Open-Source Software',
-    tagline: 'Cuts the time international students hunt for professional language by 70%.',
+    tagline: 'A Slack bot cuts the hunt for professional, inclusive language by 70 percent.',
     role: 'Software Engineer',
+    company: 'CHAOSS',
     problem:
       'International students were burning hours digging for the "right" professional phrasing on threads and search engines.',
     about:
@@ -149,8 +154,9 @@ const projects = [
     id: 'calc',
     title: 'Financial Calculator API',
     subtitle: 'Reliance Inc.',
-    tagline: 'A standalone calculator service with 10+ REST endpoints.',
+    tagline: 'A standalone API hands a live store its financial math across 10-plus endpoints.',
     role: 'Software Engineering Intern',
+    company: 'Reliance Inc.',
     problem:
       'Live e-commerce store needed financial calculation logic that could be reused across product surfaces without duplicating math.',
     about:
@@ -174,8 +180,9 @@ const projects = [
     id: 'dsa',
     title: 'DSA ChatBot',
     subtitle: 'Personal',
-    tagline: 'A study buddy for data structures and algorithms.',
+    tagline: 'A chatbot tutor walks students through data structures, one hint at a time.',
     role: 'Full-stack Engineer',
+    company: 'Independent',
     problem: 'Practicing DSA solo means no one to nudge you when you are about to brute-force an O(n²) solution.',
     about:
       'Students often struggle to master data structures and algorithms. As a personal project, I collaborated with two others to build a chatbot that assists learners with clear, concise explanations of various data structures and algorithms. It engages users in interactive conversations — answering questions and offering detailed explanations — to enhance understanding and support students through complex topics with accurate, on-demand guidance.',
@@ -195,8 +202,9 @@ const projects = [
     id: 'warrants',
     title: 'Warrants Project',
     subtitle: 'Boston University',
-    tagline: 'Visualizing warrant data for a civic transparency project.',
+    tagline: 'Thousands of court documents, scanned and searched, for an investigative story.',
     role: 'Data / Frontend',
+    company: 'The Boston Globe',
     problem: 'Warrant data sits in PDFs and tables that nobody reads.',
     about:
       'This project was part of an investigative journalism story for The Boston Globe. While the story has not been published, I can share the work involved: the goal was to automate tasks that would take humans hundreds of hours. We had thousands of JPEG images of court documents and needed to efficiently scan them into machine-readable text, run similarity checks, and summarize the documents at scale.',

@@ -39,7 +39,7 @@ function Masthead() {
 
       <div className="masthead-dateline">
         <span>{TODAY}</span>
-        <span className="masthead-dateline-loc">LA · BOSTON · NYC · ONLINE EDITION</span>
+        <span className="masthead-dateline-loc">LA · BOSTON · NYC · JC</span>
         <span>Price: Free · Always</span>
       </div>
 

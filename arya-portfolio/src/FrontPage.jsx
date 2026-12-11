@@ -27,7 +27,11 @@ function Story({ project }) {
         <strong>{project.title}.</strong> {project.tagline}
       </p>
       <p className="fp-byline">
-        By <strong>Arya Patel</strong> · <span className="fp-byline-role">{project.role}</span>
+        <span className="fp-byline-name">By Arya Patel</span>
+        <span className="fp-byline-role">
+          {project.role}
+          {project.company ? ` · ${project.company}` : ''}
+        </span>
       </p>
       <p className="fp-jump">Read full story →</p>
     </Link>
