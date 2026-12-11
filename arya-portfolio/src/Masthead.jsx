@@ -32,7 +32,7 @@ function Masthead() {
 
       <h1 className="masthead-title">
         <span className="masthead-the">The</span>
-        <span className="masthead-name">Patel Times</span>
+        <span className="masthead-name">Arya Tribune</span>
       </h1>
 
       <div className="masthead-rule" aria-hidden="true" />

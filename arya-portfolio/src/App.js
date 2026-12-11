@@ -100,7 +100,7 @@ function App() {
                 how it reads aloud.
               </p>
               <p className="desk-signoff">
-                Welcome to the Patel Times. Today's front page is below.
+                Welcome to the Arya Tribune. Today's front page is below.
               </p>
             </div>
           </motion.article>
@@ -188,6 +188,15 @@ function App() {
               byline="Research Assistant · Jun 2022 – Dec 2022"
               body="Teamed up with a PhD student to make an NLP algorithm faster and smarter. Tagged 7,000+ lines of corporate text along the way — the unglamorous foundation behind every model that ever ends up working."
             />
+            <NewsItem
+              kicker="Service Desk · Retail"
+              headline="Shift lead runs the floor at Wetzel's Pretzels."
+              deck="First job, first taste of owning the room."
+              dateline="Brea, CA"
+              byline="Shift Lead · Sep 2020 – Aug 2021"
+              body="Led shifts at Wetzel's Pretzels — opening and closing, handling the register and the rush, and keeping a small team moving when the line got long. The first place I learned that owning the outcome means noticing what needs doing before anyone asks."
+            />
+
           </div>
         </section>
 
@@ -291,7 +300,7 @@ function App() {
         <footer className="paper-colophon">
           <div className="paper-colophon-rule" />
           <p>
-            <strong>The Patel Times</strong> · Published from a single laptop, served with caffeine.
+            <strong>The Arya Tribune</strong> · Published from a single laptop, served with caffeine.
           </p>
           <p>
             Set in <em>Playfair Display</em> and <em>PT Serif</em>. Edited and engineered by Arya Patel.{' '}

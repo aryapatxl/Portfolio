@@ -1,28 +1,11 @@
-import React, { useState } from 'react';
-import { motion } from 'framer-motion';
-import Article from './Article';
+import React from 'react';
+import { Link } from 'react-router-dom';
 import projects from './projectsData';
 import './FrontPage.css';
 
-function Story({ project, onOpen, index }) {
+function Story({ project }) {
   return (
-    <motion.article
-      className="fp-story"
-      initial={{ opacity: 0, y: 24 }}
-      whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, amount: 0.2 }}
-      transition={{ duration: 0.45, delay: index * 0.05, ease: 'easeOut' }}
-      onClick={() => onOpen(project)}
-      role="button"
-      tabIndex={0}
-      onKeyDown={(e) => {
-        if (e.key === 'Enter' || e.key === ' ') {
-          e.preventDefault();
-          onOpen(project);
-        }
-      }}
-      aria-label={`Open article: ${project.title}`}
-    >
+    <Link to={`/story/${project.id}`} className="fp-story" aria-label={`Read story: ${project.title}`}>
       <div className="fp-kicker">{project.subtitle}</div>
       <h2 className="fp-headline">{project.title}</h2>
       <p className="fp-deck">{project.tagline}</p>
@@ -47,24 +30,19 @@ function Story({ project, onOpen, index }) {
         By <strong>Arya Patel</strong> · <span className="fp-byline-role">{project.role}</span>
       </p>
       <p className="fp-jump">Read full story →</p>
-    </motion.article>
+    </Link>
   );
 }
 
 function FrontPage() {
-  const [active, setActive] = useState(null);
-
   return (
-    <>
-      <div className="fp">
-        <div className="fp-grid">
-          {projects.map((p, i) => (
-            <Story key={p.id} project={p} onOpen={setActive} index={i} />
-          ))}
-        </div>
+    <div className="fp">
+      <div className="fp-grid">
+        {projects.map((p) => (
+          <Story key={p.id} project={p} />
+        ))}
       </div>
-      <Article project={active} onClose={() => setActive(null)} />
-    </>
+    </div>
   );
 }
 
