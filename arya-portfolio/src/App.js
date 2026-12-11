@@ -230,7 +230,7 @@ function App() {
               headline="Graphics officer gives BU Blockchain its visual voice."
               deck="Talks and events, turned into things students stopped to look at."
               dateline="Boston"
-              byline="Graphics Officer · BU Blockchain"
+              byline="Graphics Officer · BU Blockchain, Boston University"
               body="Handled graphics and promotional material for BU Blockchain, giving a technical club a look that read clearly to newcomers and regulars alike."
             />
             <NewsItem
@@ -238,7 +238,7 @@ function App() {
               headline="Graphics officer styles the feed for BU's fashion set."
               deck="Event graphics and a consistent look for an image-conscious crowd."
               dateline="Boston"
-              byline="Graphics Officer · Fashion & Retail Association"
+              byline="Graphics Officer · Fashion & Retail Association, Boston University"
               body="Ran visual design for the Fashion and Retail Association at Boston University — event graphics, social posts, and a steady visual identity across a very image-aware audience."
             />
             <NewsItem
@@ -246,7 +246,7 @@ function App() {
               headline="Marketing chair builds the buzz for SHADES at BU."
               deck="Campaigns that put the community's work front and center."
               dateline="Boston"
-              byline="Marketing Chair · SHADES at Boston University"
+              byline="Marketing Chair · SHADES, Boston University"
               body="Led marketing for SHADES at Boston University, growing turnout and reach through campaigns built around the community it served."
             />
           </div>
