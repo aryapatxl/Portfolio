@@ -35,9 +35,8 @@ function NewsItem({ kicker, headline, deck, dateline, byline, body, accent }) {
       <h3 className="news-headline">{headline}</h3>
       {deck && <p className="news-deck">{deck}</p>}
       <p className="news-byline">
-        By <strong>Arya Patel</strong>
-        {byline && <span className="news-byline-role"> · {byline}</span>}
-        {dateline && <span className="news-dateline"> — {dateline}</span>}
+        <span className="news-byline-name">By Arya Patel</span>
+        {byline && <span className="news-byline-role">{byline}</span>}
       </p>
       <p className="news-body">{body}</p>
     </motion.article>
@@ -84,7 +83,8 @@ function App() {
             <div className="desk-kicker">A NOTE FROM THE EDITOR</div>
             <h2 className="desk-headline">A reporter who learned to write to the machine.</h2>
             <p className="desk-byline">
-              By <strong>Arya Patel</strong> · <span>Editor-in-Chief, Software Engineer</span>
+              <span className="desk-byline-name">By Arya Patel</span>
+              <span>Editor-in-Chief · Software Engineer</span>
             </p>
             <div className="desk-body">
               <p>
@@ -100,7 +100,7 @@ function App() {
                 how it reads aloud.
               </p>
               <p className="desk-signoff">
-                Welcome to the Patel Times. Today's front page is below.
+                Welcome to the Arya Tribune. Today's front page is below.
               </p>
             </div>
           </motion.article>
@@ -121,22 +121,22 @@ function App() {
               headline="Patel ships 50+ features on Barclays' regulatory data platform."
               deck="From barebones interface to production-ready tool."
               dateline="London"
-              byline="Software Engineer · Feb 2025 – Present"
+              byline="Software Engineer · Barclays"
               accent="NEW"
-              body="Took Lighthouse from a barebones interface to something the team actually relies on — 50+ features, optimistic UI, the first real CI/CD pipeline on BCP2. Also helped shape AskRex, an internal compliance chatbot, and wrote a lot of Python and SQL on the side."
+              body="Took Lighthouse from a barebones interface to something the team actually relies on — 70+ features, optimistic UI, and the first real CI/CD pipeline. Also helped shape AskRex, an internal RAG chatbot for regulatory questions, and wrote a lot of Python and SQL on the side."
             />
             <NewsItem
               kicker="Startup Desk · Consumer"
               headline="Founding engineer at an early-stage consumer startup."
               deck="Across the stack on a live product."
               dateline="Remote"
-              byline="Founding Engineer · Jan 2025 – Present"
+              byline="Founding Engineer · Chaos"
               accent="STARTUP"
               body={
                 <>
-                  Founding engineer at an early-stage consumer startup. Shipping across the stack on a live product,
-                  owning core systems end to end, and weighing in on the parts of building a company that have nothing
-                  to do with code.{' '}
+                  Founding engineer at Chaos, a live dating app with 6,000+ downloads. Building a couples experience
+                  end to end, owning core systems across the stack, and weighing in on the parts of building a company
+                  that have nothing to do with code.{' '}
                   <a
                     href="https://apps.apple.com/us/app/chaos-curated-date-nights/id6753730431"
                     target="_blank"
@@ -153,7 +153,7 @@ function App() {
               headline="PM keeps 9 teams on track across NBC, The Grio and City of Boston."
               deck="Agile, weekly syncs, one very busy Trello board."
               dateline="Boston"
-              byline="Project Manager · Sep 2023 – May 2024"
+              byline="Project Manager · NBC, The Grio & City of Boston"
               body="Ran Agile delivery for NBC, The Grio, and the City of Boston — nine teams, three clients, one Trello board doing a lot of heavy lifting. Weekly syncs, leadership updates, and the quiet work of unblocking people before they noticed they were stuck."
             />
             <NewsItem
@@ -161,7 +161,7 @@ function App() {
               headline="Reliance intern ships a standalone Financial Calculator API."
               deck="20+ issues closed, 10+ REST endpoints, faster loads."
               dateline="Cypress, CA"
-              byline="Software Engineering Intern · Jun 2023 – Sep 2023"
+              byline="Software Engineering Intern · Reliance Inc."
               body="Spent the summer in an unfamiliar codebase, closing 20+ issues and shipping a standalone Financial Calculator API with 10+ REST endpoints. Plus a quieter win: faster page loads and a permanent working friendship with the browser dev tools."
             />
             <NewsItem
@@ -169,7 +169,7 @@ function App() {
               headline="IGS intern turns climate data into 30+ public visualizations."
               deck="Python and Flourish, for an equitable energy transition."
               dateline="Boston"
-              byline="Data Science Intern · Mar 2023 – May 2023"
+              byline="Data Science Intern · Institute for Global Sustainability"
               body="Dug through climate datasets in Python for the Institute for Global Sustainability, hunting for what an equitable energy transition actually looks like in the numbers. Turned the findings into 30+ Flourish visualizations that ended up in published research."
             />
             <NewsItem
@@ -177,7 +177,7 @@ function App() {
               headline="Juni instructor posts 100% pass rate across Python, Java and Scratch."
               deck="Custom lesson plans, 10+ students, zero fails."
               dateline="Remote"
-              byline="Computer Science Instructor · Jun 2022 – May 2023"
+              byline="Computer Science Instructor · Juni Learning"
               body="Taught 10+ kids Python, Java, and Scratch — custom lesson plans for each one, tuned to how they actually learned instead of how a textbook thought they should. The result: a 100% pass rate and a lot of small whiteboard victories."
             />
             <NewsItem
@@ -185,9 +185,18 @@ function App() {
               headline="Questrom RA tunes an NLP algorithm and tags 7,000+ lines of data."
               deck="Faster algorithm, cleaner training data."
               dateline="Boston"
-              byline="Research Assistant · Jun 2022 – Dec 2022"
+              byline="Research Assistant · Questrom School of Business"
               body="Teamed up with a PhD student to make an NLP algorithm faster and smarter. Tagged 7,000+ lines of corporate text along the way — the unglamorous foundation behind every model that ever ends up working."
             />
+            <NewsItem
+              kicker="Service Desk · Retail"
+              headline="Shift lead runs the floor at Wetzel's Pretzels."
+              deck="First job, first taste of owning the room."
+              dateline="Brea, CA"
+              byline="Shift Lead · Wetzel's Pretzels"
+              body="Led shifts at Wetzel's Pretzels — opening and closing, handling the register and the rush, and keeping a small team moving when the line got long. The first place I learned that owning the outcome means noticing what needs doing before anyone asks."
+            />
+
           </div>
         </section>
 
@@ -199,22 +208,53 @@ function App() {
               kicker="Fellowship · AI Engineering"
               headline="Headstarter AI fellowship: weekly AI builds, agentic workflows, fast iteration."
               dateline="Remote · 2024"
-              byline="Software Engineering Fellow"
+              byline="Software Engineering Fellow · Headstarter AI"
               body="Built and shipped AI-driven full-stack projects on a weekly cadence with a cohort of engineers — emphasis on prompt engineering, agentic workflows, and rapid iteration."
             />
             <NewsItem
               kicker="Fellowship · Product"
               headline="SurbhiLately PM fellowship: case studies on market dynamics, user needs."
               dateline="Remote · 2022"
-              byline="PM Fellow"
+              byline="Project Management Fellow · SurbhiLately"
               body="Applied practical PM skills to conduct in-depth case studies of market dynamics and user needs, and developed strategies to address complex business challenges."
+            />
+          </div>
+        </section>
+
+        {/* ─── COMMUNITY DESK (CLUBS / VOLUNTEERING) ─────────── */}
+        <section className="paper-section">
+          <SectionHeader label="Community Desk">Clubs, causes, and design work on the side.</SectionHeader>
+          <div className="news-grid">
+            <NewsItem
+              kicker="Community Desk · Campus"
+              headline="Graphics officer gives BU Blockchain its visual voice."
+              deck="Talks and events, turned into things students stopped to look at."
+              dateline="Boston"
+              byline="Graphics Officer · BU Blockchain, Boston University"
+              body="Handled graphics and promotional material for BU Blockchain, giving a technical club a look that read clearly to newcomers and regulars alike."
+            />
+            <NewsItem
+              kicker="Community Desk · Arts & Culture"
+              headline="Graphics officer styles the feed for BU's fashion set."
+              deck="Event graphics and a consistent look for an image-conscious crowd."
+              dateline="Boston"
+              byline="Graphics Officer · Fashion & Retail Association, Boston University"
+              body="Ran visual design for the Fashion and Retail Association at Boston University — event graphics, social posts, and a steady visual identity across a very image-aware audience."
+            />
+            <NewsItem
+              kicker="Community Desk · Arts & Culture"
+              headline="Marketing chair builds the buzz for SHADES at BU."
+              deck="Campaigns that put the community's work front and center."
+              dateline="Boston"
+              byline="Marketing Chair · SHADES, Boston University"
+              body="Led marketing for SHADES at Boston University, growing turnout and reach through campaigns built around the community it served."
             />
           </div>
         </section>
 
         {/* ─── CLASSIFIEDS (SKILLS) ──────────────────────────── */}
         <section id="classifieds" className="paper-section">
-          <SectionHeader label="Classifieds">Available for hire, debate and good coffee.</SectionHeader>
+          <SectionHeader label="Classifieds" />
           <motion.div
             className="classifieds"
             variants={fadeInUp}
@@ -261,7 +301,8 @@ function App() {
               viewport={{ once: true, amount: 0.2 }}
             >
               <span className="record-label">Secondary</span>
-              <h3>IB Diploma · Sunny Hills High School</h3>
+              <h3>Sunny Hills High School</h3>
+              <p>High School Diploma &amp; IB Diploma · California State Seal of Biliteracy (Spanish)</p>
             </motion.div>
             <motion.div
               className="record-entry"
@@ -291,11 +332,7 @@ function App() {
         <footer className="paper-colophon">
           <div className="paper-colophon-rule" />
           <p>
-            <strong>The Patel Times</strong> · Published from a single laptop, served with caffeine.
-          </p>
-          <p>
-            Set in <em>Playfair Display</em> and <em>PT Serif</em>. Edited and engineered by Arya Patel.{' '}
-            <span aria-hidden="true">— 30 —</span>
+            <strong>The Arya Tribune</strong> <span aria-hidden="true">— 30 —</span>
           </p>
         </footer>
       </main>

@@ -8,6 +8,7 @@ import ReactGA from 'react-ga4';
 import KitchenPage from "./pages/KitchenPage"
 import CalcPage from './pages/CalcPage';
 import DSAChatBot from './pages/DSAChatBot'
+import StoryPage from './StoryPage';
 
 function RouterComponent() {
     ReactGA.initialize(`${process.env.REACT_APP_GA_TRACKING_ID}`);
@@ -16,6 +17,7 @@ function RouterComponent() {
         <Router>
             <Routes>
                 <Route path="/" element={<App />} />
+                <Route path="/story/:id" element={<StoryPage />} />
                 <Route path="/KitchenGuru" element={<KitchenPage />} />
                 <Route path="/SlackBot" element={<SlackPage />} />
                 <Route path="/AIConversationCatalyst" element={<EpikPage />} />
